@@ -16,3 +16,7 @@ openrouter-models.json
 
 # Jupyter Notebook
 .ipynb_checkpoints/
+
+faq.db*
+*.db-shm
+*.db.wal
